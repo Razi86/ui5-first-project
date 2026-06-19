@@ -1,15 +1,16 @@
 sap.ui.define([
 
-    "sap/ui/core/mvc/Controller"
+    "sap/ui/core/mvc/Controller",
+    "sap/m/MessageToast"
 
-], (Controller) => {
+], (Controller,MessageToast) => {
 
     "use strict"
 
     return class App extends Controller
         {
             klickShowHello() {
-                alert("Hi Razi!");
+                MessageToast.show("Hi Razi!");
             }
         }
 
